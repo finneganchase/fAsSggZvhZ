@@ -1,0 +1,18 @@
+```python
+import random
+
+def generate_random_string(length):
+    letters = 'abcdefghijklmnopqrstuvwxyz'
+    return ''.join(random.choice(letters) for _ in range(length))
+
+def check_palindrome(s):
+    return s == s[::-1]
+
+random_string = generate_random_string(10)
+print(f"Random string: {random_string}")
+
+if check_palindrome(random_string):
+    print("The random string is a palindrome.")
+else:
+    print("The random string is not a palindrome.")
+```
